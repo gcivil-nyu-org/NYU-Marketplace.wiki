@@ -1,1 +1,2 @@
-Welcome to the S2022-Team-1-repo wiki!
+Welcome to the NYU-Marketplace wiki! 
+A place where NYU community could sell/exchange/buy/rent items
