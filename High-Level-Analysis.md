@@ -1,8 +1,10 @@
 # High-Level Context Diagram
-![image](https://user-images.githubusercontent.com/13178956/153722111-4a23a6aa-b804-490b-9e31-ffb100f0cc87.png)
+![image](https://user-images.githubusercontent.com/13178956/153722169-096648a5-2ea0-4b9c-8fbc-cf5073deeb93.png)
 
 # User Personas
-
+User
+Post Owner
+Post Viewer
 # Epics
 
 ## User registration and login
