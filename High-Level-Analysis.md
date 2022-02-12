@@ -16,6 +16,13 @@ Users can register and login to our website either using 'Continue with google' 
 * As a user, I want to be able to stay signed in to the website using the Remember Me check mark.
 
 ## Search and Browse through Posts
+Users can find different type of items by select tags. Users can use filter to choose the category and sort items. For example, they can find a textbook which is selling by the owner in the category “Books”. Users can search items by typing the name of items. Then users can browse information of the list of items. It displays some basic information including item name, item price, post date and post user. 
+
+* As a user, I want to be able to search items quickly and easily by inputting the name.
+* As a user, I want to be able to select type of items easily by choosing tags “Buy”, “Exchange” and “Rent”.
+* As a user, I want to be able to sort items easily by selecting filter.
+* As a user, I want to be able to select specific category items by clicking tags.
+* As a user, I want to be able to browse the information of items.
 
 ## Manage Posts
 
