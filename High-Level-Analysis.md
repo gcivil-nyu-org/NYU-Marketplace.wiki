@@ -1,10 +1,11 @@
 # High-Level Context Diagram
+![image](https://user-images.githubusercontent.com/13178956/153722111-4a23a6aa-b804-490b-9e31-ffb100f0cc87.png)
 
 # User Personas
 
 # Epics
 
-## Account Registration and Management (TODO remove management? Change to User registration and login)
+## User registration and login
 Users can register and login to our website either using 'Continue with google' or by providing their email id and password. User's email will be checked to ensure it ends with nyu.edu. In the case of the user providing their email and password, a verification link will be sent to their email to verify ownership. Users will have the ability to recover their account using the forgot password option. Users will be able to stay logged in for an extended period of time using the Remember Me check mark.
 
 * As a user, I want to be able to create an account using 'Continue with Google'.
