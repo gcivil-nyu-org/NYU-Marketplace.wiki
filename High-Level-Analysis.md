@@ -36,7 +36,12 @@ MANAGE POSTS
 
 
 ## Connect with the post owner
-![image](https://user-images.githubusercontent.com/51802554/153720184-14db9be8-b74c-4b96-a6f4-745632c46af2.png)
+Post viewers can connect with post owners by using “mark interest” button and leave a customized message by using comment function. On the other hand, post owner will get notified by notification system when post viewers click “mark interest” button and can check the home page(profile). It displays each post viewer who has shown interest in the post. It also shows the post viewer’s contact information and customized message.
+ 
+* As a post viewer, I want to connect with post owner by clicking the “ mark interest” button and leave the customized message to show interest.
+* As a post owner, I want to evaluate the interest from post viewer by checking their customized message and be able to connect with post viewer by checking the contact information of post viewer.
+
+
 
 ## Modify profile page
 Users can find their personal profiles by viewing the profile page. It displays some basic information of users including their account name, account photo, the school within NYU, phone number, preferred email, and so on. Some of the information is not required. 
