@@ -4,7 +4,16 @@
 
 # Epics
 
-## Account Registration and Management
+## Account Registration and Management (TODO remove management? Change to User registration and login)
+Users can register and login to our website either using 'Continue with google' or by providing their email id and password. User's email will be checked to ensure it ends with nyu.edu. In the case of the user providing their email and password, a verification link will be sent to their email to verify ownership. Users will have the ability to recover their account using the forgot password option. Users will be able to stay logged in for an extended period of time.
+
+* As a user, I want to be able to create an account using 'Continue with Google'
+* As a user, I want to be able to create an account using my email id and password.
+* As a user, I want to be able to login to my account using 'Continue with Google'
+* As a user, I want to be able to login to my account using my email id and password.
+* As a user, I want to be able to verify the ownership of my email id.
+* As a user, I want to be able to reset my account using the forgot password button.
+* As a user, I want to be able to stay signed in to the website using the Remember Me check mark.
 
 ## Search and Browse through Posts
 
