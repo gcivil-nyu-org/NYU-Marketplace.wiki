@@ -26,20 +26,20 @@ Users can find different types of items by selecting tags "Buy", "Exchange", and
 ## Manage Posts
 
 MANAGE POSTS
-* As a user, I want to create a post by adding details like item name, item cost, location and contact information.
-* As a user, I want to edit the posts I have made previously.
-* As a user, I want to delete the post that was made previously.
-* As a user, I want to view all the notifications made by other interested members.
-* As a user, I want to view contact information of the person who has shown interest.
-* As a user, I want to delete any notification that may not be relevant.
+* As a user, I want to be able to create a post by adding details like item name, item cost, location and contact information.
+* As a user, I want to be able to  edit the posts I have made previously.
+* As a user, I want to be able to  delete the post that was made previously.
+* As a user, I want to be able to  view all the notifications made by other interested members.
+* As a user, I want to be able to  view contact information of the person who has shown interest.
+* As a user, I want to be able to  delete any notification that may not be relevant.
 
 
 ## Connect with the post owner
 Post viewers can connect with post owners by using “Interested” button and leave a customized message by using comment function. On the other hand, post owner will get notified by notification system when post viewers click “Interested” button and can check the home page. It displays each post viewer who has shown interest in the post. It also shows the post viewer’s contact information and customized message.
  
-* As a user, I want to show interest in the post by clicking the “Interested” button.
-* As a user, I want to leave my customized message to post owner.
-* As a user, I want to share with the post owner my contact information which may include email or phone number.
+* As a user, I want to be able to  show interest in the post by clicking the “Interested” button.
+* As a user, I want to be able to  leave my customized message to post owner.
+* As a user, I want to be able to  share with the post owner my contact information which may include email or phone number.
 
 
 ## Modify profile page
