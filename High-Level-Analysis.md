@@ -2,9 +2,15 @@
 ![image](https://user-images.githubusercontent.com/13178956/153722169-096648a5-2ea0-4b9c-8fbc-cf5073deeb93.png)
 
 # User Personas
-User
-Post Owner
-Post Viewer
+## User
+User is a student from the NYU community who is looking to buy, sell, rent or exchange an item of interest. User can register an account and create own profile. Then user can decide to be post viewer or post owner.
+
+## Post Owner
+Post owner can sell, rent out or exchange item of interest by creating a post on NYU marketplace. Post owner will get notified when other users show interest in their post. And post owner can view the messages from the post manage page and decide on whom to contact.
+
+## Post Viewer
+Post viewer can browse through NYU marketplace and look for items they might have interest in. Post viewer can connect with post owner by clicking the "Interested" button and leaving a customized message and contact information.
+
 # Epics
 
 ## User registration and login
