@@ -36,6 +36,7 @@ MANAGE POSTS
 
 
 ## Connect with the post owner
+![image](https://user-images.githubusercontent.com/51802554/153720184-14db9be8-b74c-4b96-a6f4-745632c46af2.png)
 
 ## Modify profile page
 Users can find their personal profiles by viewing the profile page. It displays some basic information of users including their account name, account photo, the school within NYU, phone number, preferred email, and so on. Some of the information is not required. 
