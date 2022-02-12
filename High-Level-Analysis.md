@@ -27,12 +27,12 @@ Users can find different types of items by selecting tags. Users can use the fil
 ## Manage Posts
 
 MANAGE POSTS
-As a user, I want to create a post by adding details like item name, item cost, location and contact information.
-As a user, I want to edit the posts I have made previously.
-As a user, I want to delete the post that was made previously.
-As a user, I want to view all the notifications made by other interested members.
-As a user, I want to view contact information of the person who has shown interest.
-As a user, I want to delete any notification that may not be relevant.
+* As a user, I want to create a post by adding details like item name, item cost, location and contact information.
+* As a user, I want to edit the posts I have made previously.
+* As a user, I want to delete the post that was made previously.
+* As a user, I want to view all the notifications made by other interested members.
+* As a user, I want to view contact information of the person who has shown interest.
+* As a user, I want to delete any notification that may not be relevant.
 
 
 ## Connect with the post owner
