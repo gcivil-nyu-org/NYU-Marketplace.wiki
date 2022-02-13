@@ -31,10 +31,10 @@ Users can find different types of items by selecting tags "Buy", "Exchange", and
 * As a user, I want to be able to sort items easily.
 * As a user, I want to be able to filter items by category.
 * As a user, I want to be able to browse the information of items.
-
+ 
 ## Manage Posts
+Users can buy items them may need or sell off items that no longer require by creating posts about them. Users can also edit a post to update details like cost of item, location etc. Once connection with a user is made the user can delete the post from the account.
 
-MANAGE POSTS
 * As a user, I want to be able to create a post by adding details like item name, item cost, location and contact information.
 * As a user, I want to be able to  edit the posts I have made previously.
 * As a user, I want to be able to  delete the post that was made previously.
