@@ -26,29 +26,29 @@ Users can register and login to our website either using 'Continue with google' 
 ## Search and Browse through Posts
 Users can find different types of items by selecting tags "Buy", "Exchange", and "Rent". Users can use the filter to choose the category and sort items. For example, they can find textbooks which are sold in the category “Books”. Users can search items by typing the name of items. Then users can browse the information of items. It displays some basic information including item name, item price, post date, and post user. 
 
-* As a user, I want to be able to search items quickly and easily by inputting the name.
-* As a user, I want to be able to select types of items easily by choosing tags “Buy”, “Exchange” and “Rent”.
-* As a user, I want to be able to sort items easily.
-* As a user, I want to be able to filter items by category.
-* As a user, I want to be able to browse the information of items.
+* As a post viewer, I want to be able to search items quickly and easily by inputting the name.
+* As a post viewer, I want to be able to select types of items easily by choosing tags “Buy”, “Exchange” and “Rent”.
+* As a post viewer, I want to be able to sort items easily.
+* As a post viewer, I want to be able to filter items by category.
+* As a post viewer, I want to be able to browse the information of items.
  
 ## Manage Posts
 Users can sell, rent out or exchange items they no longer require by creating posts about them. Users can also edit a post to update details like cost of item, location etc. Users will be able to view and delete all the notifications for their posts. Once connection with a user is made the user can delete the post from the account.
 
-* As a user, I want to be able to create a post by adding details like item name, item cost, location and contact information.
-* As a user, I want to be able to  edit the posts I have made previously.
-* As a user, I want to be able to  delete the post that was made previously.
-* As a user, I want to be able to  view all the notifications made by other interested members.
-* As a user, I want to be able to  view contact information of the person who has shown interest.
-* As a user, I want to be able to  delete any notification that may not be relevant.
+* As a post owner, I want to be able to create a post by adding details like item name, item cost, location and contact information.
+* As a post owner, I want to be able to  edit the posts I have made previously.
+* As a post owner, I want to be able to  delete the post that was made previously.
+* As a post owner, I want to be able to  view all the notifications made by other interested members.
+* As a post owner, I want to be able to  view contact information of the person who has shown interest.
+* As a post owner, I want to be able to  delete any notification that may not be relevant.
 
 
 ## Connect with the post owner
 Post viewers can connect with post owners by using “Interested” button and leave a customized message by using comment function. On the other hand, post owner will get notified by notification system when post viewers click “Interested” button and can check the home page. It displays each post viewer who has shown interest in the post. It also shows the post viewer’s contact information and customized message.
  
-* As a user, I want to be able to  show interest in the post by clicking the “Interested” button.
-* As a user, I want to be able to  leave my customized message to post owner.
-* As a user, I want to be able to  share with the post owner my contact information which may include email or phone number.
+* As a post viewer, I want to be able to  show interest in the post by clicking the “Interested” button.
+* As a post viewer, I want to be able to  leave my customized message to post owner.
+* As a post viewer, I want to be able to  share with the post owner my contact information which may include email or phone number.
 
 
 ## Modify profile page
