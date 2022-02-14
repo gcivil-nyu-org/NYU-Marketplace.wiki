@@ -44,7 +44,7 @@ Users can sell, rent out or exchange items they no longer require by creating po
 
 
 ## Connect with the post owner
-Post viewers can connect with post owners by using “Interested” button and leave a customized message by using comment function. On the other hand, post owner will get notified by notification system when post viewers click “Interested” button and can check the home page. It displays each post viewer who has shown interest in the post. It also shows the post viewer’s contact information and customized message.
+Post viewers can connect with post owners by using “Interested” button and leave a customized message by using comment function. On the other hand, post owner will get notified by notification system when post viewers click “Interested”. 
  
 * As a post viewer, I want to be able to  show interest in the post by clicking the “Interested” button.
 * As a post viewer, I want to be able to  leave my customized message to post owner.
