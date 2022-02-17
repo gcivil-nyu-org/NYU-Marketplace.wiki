@@ -64,4 +64,9 @@ Users can find their personal profiles by viewing the profile page. It displays 
 * As a user, I want to be able to delete my profile if I choose to.
 
 
+## Report Posts
+Users will have the ability to report a post that they believe is spam, illegal or dangerous. 
+
+* As a post viewer, I want to be able to report posts that are spam, illegal or dangerous so that I can keep NYU marketplace free of unwanted posts.
+
 
