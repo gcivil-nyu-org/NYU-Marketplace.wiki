@@ -14,14 +14,14 @@ Post owner can sell, rent out or exchange item of interest by creating a post on
 Post viewer can browse through NYU marketplace and look for items they might have interest in. Post viewer can connect with post owner by clicking the "Interested" button and leaving a customized message and contact information.
 
 ## Admin
-Admin can review the reported posts and verify if these reports are valid and then proceed accordingly. Admin can delete the posts that violate the policies set forth and ban the account owner who violated the website's code of conduct.
+Admin can review the reported posts and verify if these reports are valid and then proceed accordingly. Admin can delete the posts that violate the policies set forth and ban the account owner who violated the website's code of conduct. 
 
 # Epics
 
 ## Account registration and login
 Users can register and login to our website either using 'Continue with google' or by providing their email id and password. The user's email will be checked to ensure it ends with nyu.edu. In the case of the user providing their email and password, a verification link will be sent to their email to verify ownership. Users will have the ability to recover their accounts using the forgot password option. Users will be able to stay logged in for an extended period of time using the Remember Me checkmark.
 
-Administrations also could login to our website using the same login interface as normal users. However, the functionalities that administrations have are different than normal users' fuctionalities.
+Admins also could login to our website using the same login interface as normal users.
 
 * As a user, I want to be able to create an account using 'Continue with Google'.
 * As a user, I want to be able to create an account using my email id and password.
@@ -30,8 +30,7 @@ Administrations also could login to our website using the same login interface a
 * As a user, I want to be able to reset my account using the forgot password button.
 * As a user, I want to be able to stay signed in to the website using the Remember Me checkmark.
 
-* As an administration, I want to be able to login as a normal user so that I could also use the NYU Marketplace.
-* As an administration, I want to be able to know that I am an administration so that I know I could manage the posts.
+* As an admin, I want to be able to login as a normal user so that I could also use the NYU Marketplace.
 
 
 ## Search and Browse through Posts
@@ -81,9 +80,7 @@ Users will have the ability to report a post that they believe is spam, illegal 
 ## Review reported Posts
 Admin will have the ability to review a reported post and then identify if the post is reported for valid reasons. 
 
-* As an admin, I want to be able to login to my account using 'Continue with Google'
-* As an admin, I want to be able to login to my account using my email id and password.
-* As an admin, I want to be able to reset my account using the forgot password button.
+
 * As an admin, I want to be able to view reported posts so I can validate if the post is a spam or not.
 * As an admin, I want to be able to delete a post that is abusive or illegal so the application is safe for other users.
 * As an admin, I want to be able to keep posts that were spammed for wrong reasons so all users get a fair chance to use the application.
