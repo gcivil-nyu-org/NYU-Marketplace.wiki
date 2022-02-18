@@ -81,6 +81,9 @@ Users will have the ability to report a post that they believe is spam, illegal 
 ## Review reported Posts
 Admin will have the ability to review a reported post and then identify if the post is reported for valid reasons. 
 
+* As an admin, I want to be able to login to my account using 'Continue with Google'
+* As an admin, I want to be able to login to my account using my email id and password.
+* As an admin, I want to be able to reset my account using the forgot password button.
 * As an admin, I want to be able to view reported posts so I can validate if the post is a spam or not.
 * As an admin, I want to be able to delete a post that is abusive or illegal so the application is safe for other users.
 * As an admin, I want to be able to keep posts that were spammed for wrong reasons so all users get a fair chance to use the application.
