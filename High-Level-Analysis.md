@@ -15,15 +15,21 @@ Post viewer can browse through NYU marketplace and look for items they might hav
 
 # Epics
 
-## User registration and login
-Users can register and login to our website either using 'Continue with google' or by providing their email id and password. User's email will be checked to ensure it ends with nyu.edu. In the case of the user providing their email and password, a verification link will be sent to their email to verify ownership. Users will have the ability to recover their account using the forgot password option. Users will be able to stay logged in for an extended period of time using the Remember Me check mark.
+## Account registration and login
+Users can register and login to our website either using 'Continue with google' or by providing their email id and password. The user's email will be checked to ensure it ends with nyu.edu. In the case of the user providing their email and password, a verification link will be sent to their email to verify ownership. Users will have the ability to recover their accounts using the forgot password option. Users will be able to stay logged in for an extended period of time using the Remember Me checkmark.
+
+Administrations also could login to our website using the same login interface as normal users. However, the functionalities that administrations have are different than normal users' fuctionalities.
 
 * As a user, I want to be able to create an account using 'Continue with Google'.
 * As a user, I want to be able to create an account using my email id and password.
 * As a user, I want to be able to login to my account using 'Continue with Google'
 * As a user, I want to be able to login to my account using my email id and password.
 * As a user, I want to be able to reset my account using the forgot password button.
-* As a user, I want to be able to stay signed in to the website using the Remember Me check mark.
+* As a user, I want to be able to stay signed in to the website using the Remember Me checkmark.
+
+* As an administration, I want to be able to login as a normal user so that I could also use the NYU Marketplace.
+* As an administration, I want to be able to know that I am an administration so that I know I could manage the posts.
+
 
 ## Search and Browse through Posts
 Users can find different types of items by selecting tags "Buy", "Exchange", and "Rent". Users can use the filter to choose the category and sort items. For example, they can find textbooks which are sold in the category “Books”. Users can search items by typing the name of items. Then users can browse the information of items. It displays some basic information including item name, item price, post date, and post user. 
@@ -35,22 +41,22 @@ Users can find different types of items by selecting tags "Buy", "Exchange", and
 * As a post viewer, I want to be able to browse the information of items.
  
 ## Manage Posts
-Users can sell, rent out or exchange items they no longer require by creating posts about them. Users can also edit a post to update details like cost of item, location etc. Users will be able to view and delete all the notifications for their posts. Once connection with a user is made the user can delete the post from the account.
+Users can sell, rent out, or exchange items they no longer require by creating posts about them. Users can also edit a post to update details like the cost of the item, location, etc. Users will be able to view and delete all the notifications for their posts. Once the connection with a user is made the user can delete the post from the account.
 
-* As a post owner, I want to be able to create a post by adding details like item name, item cost, location and contact information.
-* As a post owner, I want to be able to  edit the posts I have made previously.
-* As a post owner, I want to be able to  delete the post that was made previously.
-* As a post owner, I want to be able to  view all the notifications made by other interested members.
-* As a post owner, I want to be able to  view contact information of the person who has shown interest.
-* As a post owner, I want to be able to  delete any notification that may not be relevant.
+* As a post owner, I want to be able to create a post by adding details like item name, item cost, location, and contact information.
+* As a post owner, I want to be able to edit the posts I have made previously.
+* As a post owner, I want to be able to delete the post that was made previously.
+* As a post owner, I want to be able to view all the notifications made by other interested members.
+* As a post owner, I want to be able to view the contact information of the person who has shown interest.
+* As a post owner, I want to be able to delete any notification that may not be relevant.
 
 
 ## Connect with the post owner
-Post viewers can connect with post owners by using “Interested” button and leave a customized message by using comment function. On the other hand, post owner will get notified by notification system when post viewers click “Interested”. 
+Post viewers can connect with post owners by using “Interested” button and leaving a customized message by using the comment function. On the other hand, the post owner will get notified by the notification system when post viewers click “Interested”. 
  
-* As a post viewer, I want to be able to  show interest in the post by clicking the “Interested” button.
-* As a post viewer, I want to be able to  leave my customized message to post owner.
-* As a post viewer, I want to be able to  share with the post owner my contact information which may include email or phone number.
+* As a post viewer, I want to be able to show interest in the post by clicking the “Interested” button.
+* As a post viewer, I want to be able to leave my customized message to the post owner.
+* As a post viewer, I want to be able to share with the post owner my contact information which may include email or phone number.
 
 
 ## Modify profile page
