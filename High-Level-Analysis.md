@@ -78,4 +78,10 @@ Users will have the ability to report a post that they believe is spam, illegal 
 
 * As a post viewer, I want to be able to report posts that are spam, illegal or dangerous so that I can keep NYU marketplace free of unwanted posts.
 
+## Review reported Posts
+Admin will have the ability to review a reported post and then identify if the post is reported for valid reasons. 
+
+* As an admin, I want to be able to view reported posts so I can validate if the post is a spam or not.
+* As an admin, I want to be able to delete a post that is abusive or illegal so the application is safe for other users.
+* As an admin, I want to be able to keep posts that were spammed for wrong reasons so all users get a fair chance to use the application.
 
