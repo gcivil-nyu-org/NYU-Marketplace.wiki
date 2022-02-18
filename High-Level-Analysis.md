@@ -13,6 +13,9 @@ Post owner can sell, rent out or exchange item of interest by creating a post on
 ## Post Viewer
 Post viewer can browse through NYU marketplace and look for items they might have interest in. Post viewer can connect with post owner by clicking the "Interested" button and leaving a customized message and contact information.
 
+## Admin
+Admin can review the reported posts and verify if these reports are valid and then proceed accordingly. Admin can delete the posts that violate the policies set forth and ban the account owner who violated the website's code of conduct.
+
 # Epics
 
 ## Account registration and login
