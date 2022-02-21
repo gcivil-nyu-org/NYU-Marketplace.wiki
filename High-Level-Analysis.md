@@ -31,6 +31,7 @@ Admins can also login to our website using the same login interface as normal us
 * As a user, I want to be able to stay signed in to the website using the Remember Me checkmark so that I don't have to login each time I visit NYU marketplace.
 * As a user, I want to be able to signup/login only using my NYU email address, and not any other email address so that I can be sure that only members of the NYU community can access NYU marketplace.
 
+
 * As an admin, I want to be able to login as a normal user so that I could also use the NYU Marketplace.
 
 
