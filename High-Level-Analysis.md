@@ -21,14 +21,15 @@ Admin can review the reported posts and verify if these reports are valid and th
 ## Account registration and login
 Users can register and login to our website either using 'Continue with google' or by providing their email id and password. The user's email will be checked to ensure it ends with nyu.edu. In the case of the user providing their email and password, a verification link will be sent to their email to verify ownership. Users will have the ability to recover their accounts using the forgot password option. Users will be able to stay logged in for an extended period of time using the Remember Me checkmark.
 
-Admins also could login to our website using the same login interface as normal users.
+Admins can also login to our website using the same login interface as normal users.
 
-* As a user, I want to be able to create an account using 'Continue with Google'.
-* As a user, I want to be able to create an account using my email id and password.
-* As a user, I want to be able to login to my account using 'Continue with Google'
-* As a user, I want to be able to login to my account using my email id and password.
-* As a user, I want to be able to reset my account using the forgot password button.
-* As a user, I want to be able to stay signed in to the website using the Remember Me checkmark.
+* As a user, I want to be able to create an account using 'Continue with Google' so that I can access NYU marketplace using my Google account.
+* As a user, I want to be able to create an account using my email id and password so that I can access NYU marketplace using my email id and password.
+* As a user, I want to be able to login to my account using 'Continue with Google' so that I can access NYU marketplace using my Google account.
+* As a user, I want to be able to login to my account using my email id and password so that I can access NYU marketplace using my email id and password.
+* As a user, I want to be able to reset my account using the forgot password button so that I can recover my account if I forget my password.
+* As a user, I want to be able to stay signed in to the website using the Remember Me checkmark so that I don't have to login each time I visit NYU marketplace.
+* As a user, I want to be able to signup/login only using my NYU email address, and not any other email address so that I can be sure that only members of the NYU community can access NYU marketplace.
 
 * As an admin, I want to be able to login as a normal user so that I could also use the NYU Marketplace.
 
