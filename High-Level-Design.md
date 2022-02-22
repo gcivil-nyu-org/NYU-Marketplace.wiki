@@ -1,4 +1,4 @@
-# High-Level Design
+****# High-Level Design
 
 
 ## Manage posts
@@ -16,6 +16,7 @@
 
 
 ## Report posts
+![Sequence diagram - Report Posts](https://user-images.githubusercontent.com/83237232/155222138-baa2567f-59fb-44bd-8b6b-5ccc0db72f5d.png)
 
 
 ## Review reported posts
