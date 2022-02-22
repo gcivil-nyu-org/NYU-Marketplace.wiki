@@ -11,6 +11,9 @@
 ## Modify profile page
 ![Modify Profile Page-Weineng](https://user-images.githubusercontent.com/54590247/155223027-bf8cedfa-04c2-45ed-b9dc-6411e0c9095e.png)
 
+## Search and Browse through the posts
+
+![search and browse through the posts.pdf](https://github.com/gcivil-nyu-org/S2022-Team-1-repo/files/8120382/search.and.browse.through.the.posts.pdf)
 
 
 ## Connect with the post owner
