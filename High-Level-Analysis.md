@@ -41,11 +41,11 @@ Admins can also login to our website using the same login interface as normal us
 ## Search and Browse through Posts
 Users can find different types of items by selecting tags "Buy", "Exchange", and "Rent". Users can use the filter to choose the category and sort items. For example, they can find textbooks which are sold in the category “Books”. Users can search items by typing the name of items. Then users can browse the information of items. It displays some basic information including item name, item price, post date, and post user. 
 
-* As a post viewer, I want to be able to search items quickly and easily by inputting the name.
-* As a post viewer, I want to be able to select types of items easily by choosing tags “Buy”, “Exchange” and “Rent”.
-* As a post viewer, I want to be able to sort items easily.
-* As a post viewer, I want to be able to filter items by category.
-* As a post viewer, I want to be able to browse the information of items.
+* As a post viewer, I want to be able to search items quickly and easily by inputting the name so that I could find the specific items I want.
+* As a post viewer, I want to be able to select types of items easily by choosing tags “Buy”, “Exchange” and “Rent” so that I could filter the types of items.
+* As a post viewer, I want to be able to sort items easily so that I could find what I want quickly.
+* As a post viewer, I want to be able to filter items by category so that I could find the items of a specific type.
+* As a post viewer, I want to be able to browse the information of items so that I could have a glance at the information of the item.
  
 ## Manage Posts
 Users can sell, rent out, or exchange items they no longer require by creating posts about them. Users can also edit a post to update details like the cost of the item, location, etc. Users will be able to view and delete all the notifications for their posts. Once the connection with a user is made the user can delete the post from the account.
