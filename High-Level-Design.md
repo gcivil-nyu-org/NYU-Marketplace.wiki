@@ -1,7 +1,5 @@
 # High-Level Design
 
-## Review reported posts
-
 
 ## Manage posts
 
@@ -11,6 +9,10 @@
 
 
 ## Modify profile page
+
+
+## Connect with the post owner
+![Sequence diagram - Connect with the post owner](https://user-images.githubusercontent.com/83237232/155222025-8fc545ae-6c3d-4d25-89b3-dbd21f3c3d76.png)
 
 
 ## Report posts
