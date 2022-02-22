@@ -12,9 +12,7 @@
 ![Modify Profile Page-Weineng](https://user-images.githubusercontent.com/54590247/155223027-bf8cedfa-04c2-45ed-b9dc-6411e0c9095e.png)
 
 ## Search and Browse through the posts
-
-![search and browse through the posts.pdf](https://github.com/gcivil-nyu-org/S2022-Team-1-repo/files/8120382/search.and.browse.through.the.posts.pdf)
-
+<img width="881" alt="Screen Shot 2022-02-22 at 5 01 05 PM" src="https://user-images.githubusercontent.com/51802554/155226911-cc6ce894-7252-4f3a-9e59-a11c8001de7f.png">
 
 ## Connect with the post owner
 ![Sequence diagram - Connect with the post owner](https://user-images.githubusercontent.com/83237232/155222025-8fc545ae-6c3d-4d25-89b3-dbd21f3c3d76.png)
