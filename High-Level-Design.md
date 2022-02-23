@@ -2,7 +2,8 @@
 
 
 ## Manage posts
-![image](https://user-images.githubusercontent.com/53651879/155255088-e8c463d9-c9a9-430e-a34a-e6788494a6b9.png)
+![image](https://user-images.githubusercontent.com/53651879/155256481-67f43a6b-679b-4218-ae6b-a167d4fe21ad.png)
+
 
 
 ## Account registration and login
@@ -24,4 +25,5 @@
 
 
 ## Review reported posts
+![image](https://user-images.githubusercontent.com/53651879/155255088-e8c463d9-c9a9-430e-a34a-e6788494a6b9.png)
 
