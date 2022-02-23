@@ -2,6 +2,7 @@
 
 
 ## Manage posts
+![image](https://user-images.githubusercontent.com/53651879/155255088-e8c463d9-c9a9-430e-a34a-e6788494a6b9.png)
 
 
 ## Account registration and login
