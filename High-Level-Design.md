@@ -2,8 +2,7 @@
 
 
 ## Manage posts
-![image](https://user-images.githubusercontent.com/53651879/155256481-67f43a6b-679b-4218-ae6b-a167d4fe21ad.png)
-
+<img width="704" alt="Screen Shot 2022-02-22 at 10 23 49 PM" src="https://user-images.githubusercontent.com/53651879/155256927-459f4040-8230-4907-8cfc-5097d7345bd4.png">
 
 
 ## Account registration and login
